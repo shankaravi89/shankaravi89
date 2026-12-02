@@ -98,7 +98,7 @@ My MSc projects have given me experience applying Python, SQL, Spark, R and Powe
 ---
 
 ## 📜 Certifications
-Datacamp Certiicates
+Datacamp Certificates
 - Time Series Analysis in R — Mar 2026
 - Introduction to Regression in R — Mar 2026
 - Introduction to Data Visualization with ggplot2 — Mar 2026
@@ -113,4 +113,4 @@ Datacamp Certiicates
 
 ## 🎯 Career Focus
 
-I’m interested in Business Analyst and operations-focused roles where I can connect stakeholder needs, business processes and data—especially in logistics, supply chain and technology.![Uploading image.png…]()
+I’m interested in Business Analyst and operations-focused roles where I can connect stakeholder needs, business processes and data—especially in logistics, supply chain and technology.
