@@ -98,7 +98,7 @@ My MSc projects have given me experience applying Python, SQL, Spark, R and Powe
 ---
 
 ## 📜 Certifications
-Datacamp Certificates
+DataCamp Certificates
 - Time Series Analysis in R — Mar 2026
 - Introduction to Regression in R — Mar 2026
 - Introduction to Data Visualization with ggplot2 — Mar 2026
